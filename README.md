@@ -10,6 +10,8 @@ gardées même quand elles me donnent tort.
 
 - [Nova](https://github.com/Breizhimic/nova) : assistant vocal pour Windows, plus
   de 80 outils, confirmation vocale avant d'écrire un fichier ou d'envoyer un message.
+- [WorldChat](https://github.com/Breizhimic/WorldChat) : messagerie traduite sur
+  l'appareil du destinataire, droits vérifiés par la base (RLS).
 - [BudgetBot](https://github.com/Breizhimic/budgetbot) : budget à partir des
   relevés bancaires, sans aucun appel réseau.
 - [BiblioBot](https://github.com/Breizhimic/bibliobot) : inventaire de
@@ -18,6 +20,8 @@ gardées même quand elles me donnent tort.
   un moteur de rendu en glyphes, de 15,3 à 4,5 ms par image.
 - [Station météo](https://github.com/Breizhimic/stationmeteo) : Raspberry Pi,
   capteurs Zigbee, écran en kiosque.
+- [GameHub](https://github.com/Breizhimic/GameHub) : dix jeux web en JavaScript
+  et leur vitrine.
 - Trading : [PatternBot](https://github.com/Breizhimic/patternbot),
   [ScalpingBot](https://github.com/Breizhimic/scalpingbot) et
   [TradingBot](https://github.com/Breizhimic/tradingbot). Backtests frais
